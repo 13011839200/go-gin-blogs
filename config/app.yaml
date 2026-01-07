@@ -1,0 +1,7 @@
+mysql:
+  dsn: "root:88888888@tcp(127.0.0.1:3306)/go_store?charset=utf8mb4&parseTime=True&loc=Local"
+jwt:
+  secret: "blog-system-jwt-secret-123"
+  expire_time: 72h
+server:
+  port: "8080"
